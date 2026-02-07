@@ -1,0 +1,42 @@
+{"ts":"2026-02-07T05:38:53Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"obsidian","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T05:38:54Z","source":"gt","type":"session_start","actor":"bonished/witness","payload":{"actor_pid":"bonished/witness-17075","cwd":"/Users/danski/dev/gt/bonished/witness","role":"bonished/witness","session_id":"bonished/witness-17075","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-02-07T05:39:04Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-lhs","target":"bonished/polecats/obsidian"},"visibility":"feed"}
+{"ts":"2026-02-07T05:39:10Z","source":"gt","type":"session_start","actor":"bonished/refinery","payload":{"actor_pid":"bonished/refinery-21304","cwd":"/Users/danski/dev/gt/bonished/refinery/rig","role":"bonished/refinery","session_id":"bonished/refinery-21304","topic":"patrol"},"visibility":"feed"}
+{"ts":"2026-02-07T05:39:23Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"quartz","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T05:39:24Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-bbi","target":"bonished/polecats/quartz"},"visibility":"feed"}
+{"ts":"2026-02-07T05:39:43Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"jasper","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T05:39:44Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-88d","target":"bonished/polecats/jasper"},"visibility":"feed"}
+{"ts":"2026-02-07T17:55:04Z","source":"gt","type":"nudge","actor":"mayor","payload":{"reason":"[from mayor] Land now: git add, commit, bd sync, git push. Work is not done until pushed.","rig":"bonished","target":"bonished/obsidian"},"visibility":"feed"}
+{"ts":"2026-02-07T17:55:06Z","source":"gt","type":"nudge","actor":"mayor","payload":{"reason":"[from mayor] Land now: git add, commit, bd sync, git push. Work is not done until pushed.","rig":"bonished","target":"bonished/quartz"},"visibility":"feed"}
+{"ts":"2026-02-07T17:55:08Z","source":"gt","type":"nudge","actor":"mayor","payload":{"reason":"[from mayor] Land now: git add, commit, bd sync, git push. Work is not done until pushed.","rig":"bonished","target":"bonished/jasper"},"visibility":"feed"}
+{"ts":"2026-02-07T18:22:09Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"onyx","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T18:22:11Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-x2y","target":"bonished/polecats/onyx"},"visibility":"feed"}
+{"ts":"2026-02-07T19:32:54Z","source":"gt","type":"done","actor":"bonished/jasper","payload":{"bead":"hq-88d","branch":"polecat/jasper/hq-88d@mlbvwub5"},"visibility":"feed"}
+{"ts":"2026-02-07T19:32:55Z","source":"gt","type":"session_death","actor":"bonished/polecats/jasper","payload":{"agent":"bonished/polecats/jasper","caller":"gt done","reason":"self-clean: done means gone","session":"gt-bonished-jasper"},"visibility":"feed"}
+{"ts":"2026-02-07T19:32:57Z","source":"gt","type":"done","actor":"bonished/quartz","payload":{"bead":"hq-bbi","branch":"polecat/quartz/hq-bbi@mlbvwetl"},"visibility":"feed"}
+{"ts":"2026-02-07T19:32:58Z","source":"gt","type":"session_death","actor":"bonished/polecats/quartz","payload":{"agent":"bonished/polecats/quartz","caller":"gt done","reason":"self-clean: done means gone","session":"gt-bonished-quartz"},"visibility":"feed"}
+{"ts":"2026-02-07T19:33:18Z","source":"gt","type":"mail","actor":"mayor/","payload":{"subject":"POLECAT_DONE: jasper/hq-88d","to":"bonished/witness"},"visibility":"feed"}
+{"ts":"2026-02-07T19:33:20Z","source":"gt","type":"mail","actor":"mayor/","payload":{"subject":"POLECAT_DONE: quartz/hq-bbi","to":"bonished/witness"},"visibility":"feed"}
+{"ts":"2026-02-07T19:33:37Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"obsidian","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T19:33:59Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"quartz","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T19:34:02Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-x2y","target":"bonished/polecats/quartz"},"visibility":"feed"}
+{"ts":"2026-02-07T19:34:20Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"jasper","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T19:34:23Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-lhs","target":"bonished/polecats/jasper"},"visibility":"feed"}
+{"ts":"2026-02-07T20:11:59Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"obsidian","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T20:11:59Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-k9z","target":"bonished/polecats/obsidian"},"visibility":"feed"}
+{"ts":"2026-02-07T20:12:28Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"onyx","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T20:12:28Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-s14","target":"bonished/polecats/onyx"},"visibility":"feed"}
+{"ts":"2026-02-07T20:12:56Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"opal","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T20:12:56Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-ko7","target":"bonished/polecats/opal"},"visibility":"feed"}
+{"ts":"2026-02-07T20:13:24Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"topaz","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T20:13:25Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-1tj","target":"bonished/polecats/topaz"},"visibility":"feed"}
+{"ts":"2026-02-07T20:13:53Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"garnet","rig":"bonished"},"visibility":"feed"}
+{"ts":"2026-02-07T20:13:53Z","source":"gt","type":"sling","actor":"mayor","payload":{"bead":"hq-ha2","target":"bonished/polecats/garnet"},"visibility":"feed"}
+{"ts":"2026-02-07T20:13:56Z","source":"gt","type":"done","actor":"bonished/obsidian","payload":{"bead":"hq-k9z","branch":"polecat/obsidian/hq-k9z@mlcr2l1d"},"visibility":"feed"}
+{"ts":"2026-02-07T20:13:57Z","source":"gt","type":"session_death","actor":"bonished/polecats/obsidian","payload":{"agent":"bonished/polecats/obsidian","caller":"gt done","reason":"self-clean: done means gone","session":"gt-bonished-obsidian"},"visibility":"feed"}
+{"ts":"2026-02-07T20:17:54Z","source":"gt","type":"done","actor":"bonished/topaz","payload":{"bead":"hq-1tj","branch":"polecat/topaz/hq-1tj@mlcr4f3t"},"visibility":"feed"}
+{"ts":"2026-02-07T20:17:55Z","source":"gt","type":"session_death","actor":"bonished/polecats/topaz","payload":{"agent":"bonished/polecats/topaz","caller":"gt done","reason":"self-clean: done means gone","session":"gt-bonished-topaz"},"visibility":"feed"}
+{"ts":"2026-02-07T20:20:31Z","source":"gt","type":"done","actor":"bonished/opal","payload":{"bead":"hq-ko7","branch":"polecat/opal/hq-ko7@mlcr3t57"},"visibility":"feed"}
+{"ts":"2026-02-07T20:20:32Z","source":"gt","type":"session_death","actor":"bonished/polecats/opal","payload":{"agent":"bonished/polecats/opal","caller":"gt done","reason":"self-clean: done means gone","session":"gt-bonished-opal"},"visibility":"feed"}
+{"ts":"2026-02-07T20:22:02Z","source":"gt","type":"done","actor":"bonished/garnet","payload":{"bead":"hq-ha2","branch":"polecat/garnet/hq-ha2@mlcr516m"},"visibility":"feed"}
+{"ts":"2026-02-07T20:22:03Z","source":"gt","type":"session_death","actor":"bonished/polecats/garnet","payload":{"agent":"bonished/polecats/garnet","caller":"gt done","reason":"self-clean: done means gone","session":"gt-bonished-garnet"},"visibility":"feed"}
